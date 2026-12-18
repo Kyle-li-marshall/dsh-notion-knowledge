@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Notion knowledge",
+    "description": "Save durable knowledge to Notion from chat: create a page (or a private draft when no parent page is given) and append Markdown to an existing page. Uses the Notion connection already linked in DSH."
+  }
+}

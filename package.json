@@ -1,0 +1,46 @@
+{
+  "name": "dsh-notion-knowledge",
+  "version": "0.1.0",
+  "description": "Save and append durable knowledge in Notion from DeepSeek Harness using the Notion connection already linked in DSH.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Kyle-li-marshall",
+  "homepage": "https://github.com/Kyle-li-marshall/dsh-notion-knowledge#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kyle-li-marshall/dsh-notion-knowledge.git"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "notion",
+    "knowledge",
+    "mcp"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "exports": {
+    ".": {
+      "default": "./index.js"
+    },
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib/notion.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

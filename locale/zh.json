@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Notion 知识库",
+    "description": "在对话中把值得长期保留的知识保存到 Notion：新建页面（不指定父页面时创建私有草稿），或向已有页面追加 Markdown。复用 DSH 中已连接的 Notion 授权。"
+  }
+}

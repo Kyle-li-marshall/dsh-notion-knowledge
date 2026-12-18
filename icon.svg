@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Notion knowledge">
+  <path d="M3.5 2.5h5.25l3.25 3.25v7.75h-8.5z" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round"/>
+  <path d="M8.75 2.5v3.25H12M5.5 8.25h4.5M5.5 10.75h2.75" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
